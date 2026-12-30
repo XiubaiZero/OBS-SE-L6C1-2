@@ -1,0 +1,90 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="Task3a" name="T3(a) Class - AppointmentBookingService">
+    <mxGraphModel dx="2220" dy="1820" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1015" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="head" parent="1" vertex="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#000000;fontSize=22;fontFamily=Arial;" value="T3(a)   Class Diagram of AppointmentBookingService">
+          <mxGeometry as="geometry" x="57" y="20" width="1540" height="36"/>
+        </mxCell>
+        <mxCell id="pkg" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FFFFFF;fontSize=13;verticalAlign=top;align=left;spacingTop=12;spacingLeft=16;fontSize=16;fontStyle=1;fontFamily=Arial;" value="«component»  AppointmentBookingService">
+          <mxGeometry as="geometry" x="57" y="89" width="1540" height="865"/>
+        </mxCell>
+        <mxCell id="mgr" parent="1" vertex="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;fontSize=16;startSize=34;swimlaneFillColor=#FFFFFF;fontFamily=Arial;fontSize=19;startSize=42;" value="BookingManager">
+          <mxGeometry as="geometry" x="487" y="165" width="680" height="282"/>
+        </mxCell>
+        <mxCell id="mgr_attr" parent="mgr" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontSize=14;verticalAlign=middle;fontFamily=Arial;fontSize=17;spacingLeft=16;" value="- client: BookingClient&#10;- repository: BookingRepository&#10;- maxAdvanceDays: int = 90">
+          <mxGeometry as="geometry" x="0" y="42" width="680" height="94"/>
+        </mxCell>
+        <mxCell id="mgr_div" parent="mgr" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;fontFamily=Arial;" value="">
+          <mxGeometry as="geometry" x="0" y="134" width="680" height="4"/>
+        </mxCell>
+        <mxCell id="mgr_ops" parent="mgr" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontSize=14;verticalAlign=middle;fontFamily=Arial;fontSize=17;spacingLeft=16;" value="+ getAvailableSlots(owner, veh, type, date): SlotDTO[*]&#10;+ createAppointment(req): BookingDTO&#10;+ rescheduleAppointment(id, owner, date, slot): BookingDTO&#10;+ cancelAppointment(id, owner, reason): Boolean&#10;+ getOwnerAppointments(owner): BookingDTO[*]">
+          <mxGeometry as="geometry" x="0" y="136" width="680" height="146"/>
+        </mxCell>
+        <mxCell id="client" parent="1" vertex="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;fontSize=16;startSize=34;swimlaneFillColor=#FFFFFF;fontFamily=Arial;fontSize=19;startSize=42;" value="BookingClient">
+          <mxGeometry as="geometry" x="120" y="615" width="616" height="204"/>
+        </mxCell>
+        <mxCell id="client_attr" parent="client" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontSize=14;verticalAlign=middle;fontFamily=Arial;fontSize=17;spacingLeft=16;" value="- maxAttempts: int = 3">
+          <mxGeometry as="geometry" x="0" y="42" width="616" height="42"/>
+        </mxCell>
+        <mxCell id="client_div" parent="client" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;fontFamily=Arial;" value="">
+          <mxGeometry as="geometry" x="0" y="82" width="616" height="4"/>
+        </mxCell>
+        <mxCell id="client_ops" parent="client" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontSize=14;verticalAlign=middle;fontFamily=Arial;fontSize=17;spacingLeft=16;" value="+ verifyVehicleOwnership(owner, veh): Boolean&#10;+ queryAvailableSlots(date, type): SlotDTO[*]&#10;+ reserve(req): ReservationResult&#10;+ reserveReplacement(appt, date, slot): ReservationResult">
+          <mxGeometry as="geometry" x="0" y="84" width="616" height="120"/>
+        </mxCell>
+        <mxCell id="repo" parent="1" vertex="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=0;html=1;fontSize=12;fillColor=#FFFFFF;strokeColor=#000000;fontSize=16;startSize=34;swimlaneFillColor=#FFFFFF;fontFamily=Arial;fontSize=19;startSize=42;" value="BookingRepository">
+          <mxGeometry as="geometry" x="918" y="615" width="616" height="256"/>
+        </mxCell>
+        <mxCell id="repo_attr" parent="repo" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontSize=14;verticalAlign=middle;fontFamily=Arial;fontSize=17;spacingLeft=16;" value="- store: BookingDB&#10;- minNoticeHours: int = 24">
+          <mxGeometry as="geometry" x="0" y="42" width="616" height="68"/>
+        </mxCell>
+        <mxCell id="repo_div" parent="repo" vertex="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;fontFamily=Arial;" value="">
+          <mxGeometry as="geometry" x="0" y="108" width="616" height="4"/>
+        </mxCell>
+        <mxCell id="repo_ops" parent="repo" vertex="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=9;fontSize=14;verticalAlign=middle;fontFamily=Arial;fontSize=17;spacingLeft=16;" value="+ insert(req, ref): BookingDTO&#10;+ findEditable(id, owner): Appointment [0..1]&#10;+ move(id, date, slot, ref): BookingDTO&#10;+ cancel(id, owner, reason): Boolean&#10;+ findByOwner(owner): BookingDTO[*]">
+          <mxGeometry as="geometry" x="0" y="110" width="616" height="146"/>
+        </mxCell>
+        <mxCell id="calls" parent="1" edge="1" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.15;labelBackgroundColor=#FFFFFF;fontSize=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;exitX=0.25;fontSize=16;startArrow=none;endArrow=none;dashed=0;" value="uses" source="mgr" target="client">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <Array as="points">
+              <mxPoint x="657" y="552"/>
+              <mxPoint x="428" y="552"/>
+            </Array>
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="calls0" parent="calls" vertex="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=15;" value="1" connectable="0">
+          <mxGeometry as="geometry" relative="1" x="-0.91">
+            <mxPoint as="offset" x="-13" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="calls1" parent="calls" vertex="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=15;" value="1" connectable="0">
+          <mxGeometry as="geometry" relative="1" x="0.91">
+            <mxPoint as="offset" x="-13" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stores" parent="1" edge="1" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.15;labelBackgroundColor=#FFFFFF;fontSize=14;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;fontFamily=Arial;exitX=0.75;fontSize=16;startArrow=none;endArrow=none;dashed=0;" value="persists via" source="mgr" target="repo">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <Array as="points">
+              <mxPoint x="997" y="552"/>
+              <mxPoint x="1226" y="552"/>
+            </Array>
+            <mxPoint as="offset" x="0" y="-15"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stores0" parent="stores" vertex="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=15;" value="1" connectable="0">
+          <mxGeometry as="geometry" relative="1" x="-0.91">
+            <mxPoint as="offset" x="-13" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stores1" parent="stores" vertex="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=#FFFFFF;fontFamily=Arial;fontSize=15;" value="1" connectable="0">
+          <mxGeometry as="geometry" relative="1" x="0.91">
+            <mxPoint as="offset" x="-13" y="0"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

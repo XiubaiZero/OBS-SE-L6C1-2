@@ -1,0 +1,83 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" compressed="false" version="29.6.6">
+  <diagram id="AutoCareInventoryClass" name="AutoCare-Inventory - Class">
+    <mxGraphModel dx="1218" dy="945" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1280" pageHeight="960" background="#ffffff" math="0" shadow="0" adaptiveColors="none">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sheet" parent="1" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;fillColor=#ffffff;whiteSpace=wrap;rounded=0;fontSize=14;fillColor=none;pointerEvents=0;" value="" vertex="1">
+          <mxGeometry height="920" width="1240" x="12" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="item" parent="1" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;fillColor=#ffffff;whiteSpace=wrap;rounded=0;fontSize=14;fontSize=14;align=left;verticalAlign=top;overflow=fill;spacing=0;" value="&lt;div style=&quot;text-align:center;padding:4px 0;line-height:19px;font-size:16px&quot;&gt;&lt;span style=&quot;font-size:12px&quot;&gt;«value object»&lt;/span&gt;&lt;br&gt;&lt;b&gt;RequestedPart&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;− partNumber: String {readOnly}&lt;br&gt;− quantity: int&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;+ getPartNumber(): String&lt;br&gt;+ getQuantity(): int&lt;br&gt;+ isValid(): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="176" width="443" x="74" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="req" parent="1" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;fillColor=#ffffff;whiteSpace=wrap;rounded=0;fontSize=14;fontSize=14;align=left;verticalAlign=top;overflow=fill;spacing=0;" value="&lt;div style=&quot;text-align:center;padding:4px 0;line-height:19px;font-size:16px&quot;&gt;&lt;span style=&quot;font-size:12px&quot;&gt;«entity»&lt;/span&gt;&lt;br&gt;&lt;b&gt;PartsRequest&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;− requestId: String {readOnly}&lt;br&gt;− recordId: String {readOnly}&lt;br&gt;− items: List&amp;lt;RequestedPart&amp;gt;&lt;br&gt;− result: FulfilmentResult [0..1]&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;+ getRequestId(): String&lt;br&gt;+ getRecordId(): String&lt;br&gt;+ getItems(): List&amp;lt;RequestedPart&amp;gt;&lt;br&gt;+ getResult(): FulfilmentResult [0..1]&lt;br&gt;+ isPending(): Boolean&lt;br&gt;+ matchesSubmission(other: PartsRequest): Boolean&lt;br&gt;+ recordOutcome(result: FulfilmentResult): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="302" width="443" x="74" y="351" as="geometry" />
+        </mxCell>
+        <mxCell id="policy" parent="1" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;fillColor=#ffffff;whiteSpace=wrap;rounded=0;fontSize=14;fontSize=14;align=left;verticalAlign=top;overflow=fill;spacing=0;" value="&lt;div style=&quot;text-align:center;padding:4px 0;line-height:19px;font-size:16px&quot;&gt;&lt;b&gt;FulfilmentPolicy&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;+ validate(request: PartsRequest): ValidationResult&lt;br&gt;− validateItems(items: List&amp;lt;RequestedPart&amp;gt;): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="85" width="443" x="74" y="797" as="geometry" />
+        </mxCell>
+        <mxCell id="manager" parent="1" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;fillColor=#ffffff;whiteSpace=wrap;rounded=0;fontSize=14;fontSize=14;align=left;verticalAlign=top;overflow=fill;spacing=0;" value="&lt;div style=&quot;text-align:center;padding:4px 0;line-height:19px;font-size:16px&quot;&gt;&lt;b&gt;PartsFulfilmentService&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;− policy: FulfilmentPolicy&lt;br&gt;− stock: StockGateway&lt;br&gt;− repository: PartsRequestRepository&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;+ enqueue(request: PartsRequest): QueueResult&lt;br&gt;+ processRequest(requestId: String): FulfilmentResult&lt;br&gt;+ getFulfilment(requestId: String): FulfilmentResult&lt;br&gt;+ listPending(): PendingRequestsResult&lt;br&gt;− issueRequestedParts(request: PartsRequest): StockIssueResult&lt;br&gt;− saveFulfilmentResult(requestId: String, result: FulfilmentResult): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="536" x="671" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" parent="1" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;fillColor=#ffffff;whiteSpace=wrap;rounded=0;fontSize=14;fontSize=14;align=left;verticalAlign=top;overflow=fill;spacing=0;" value="&lt;div style=&quot;text-align:center;padding:4px 0;line-height:19px;font-size:16px&quot;&gt;&lt;b&gt;PartsRequestRepository&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;− data: IPartsRequestData&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;+ insertIfAbsent(request: PartsRequest): QueueResult&lt;br&gt;+ findPending(): PendingRequestsResult&lt;br&gt;+ findById(requestId: String): PartsRequest [0..1]&lt;br&gt;+ saveOutcome(requestId: String, result: FulfilmentResult): Boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="166" width="536" x="671" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="gateway" parent="1" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;fillColor=#ffffff;whiteSpace=wrap;rounded=0;fontSize=14;fontSize=14;align=left;verticalAlign=top;overflow=fill;spacing=0;" value="&lt;div style=&quot;text-align:center;padding:4px 0;line-height:19px;font-size:16px&quot;&gt;&lt;b&gt;StockGateway&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;− transactions: IStockTransaction&lt;/div&gt;&lt;div style=&quot;border-top:1px solid #000000&quot;&gt;&lt;/div&gt;&lt;div style=&quot;padding:5px 9px;line-height:21px;text-align:left&quot;&gt;+ issueIfAvailable(requestId: String, items: List&amp;lt;RequestedPart&amp;gt;): StockIssueResult&lt;/div&gt;" vertex="1">
+          <mxGeometry height="107" width="536" x="671" y="431" as="geometry" />
+        </mxCell>
+        <mxCell id="composition" edge="1" parent="1" source="req" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;noEdgeStyle=1;rounded=0;fontSize=13;labelBackgroundColor=#ffffff;startArrow=diamond;startFill=1;endArrow=none;exitX=0.5;exitY=0;exitPerimeter=0;entryX=0.5;entryY=1;entryPerimeter=0;" target="item" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="many" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;" value="1..*" vertex="1">
+          <mxGeometry height="21" width="43" x="302" y="231" as="geometry" />
+        </mxCell>
+        <mxCell id="one" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="21" width="26" x="303" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="usesPolicy" edge="1" parent="1" source="manager" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;noEdgeStyle=1;rounded=0;fontSize=13;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;exitX=0;exitY=0.78;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="policy" value="applies">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-33" y="143" as="offset" />
+            <Array as="points">
+              <mxPoint x="590" y="244" />
+              <mxPoint x="590" y="839.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="usesStock" edge="1" parent="1" source="manager" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;noEdgeStyle=1;rounded=0;fontSize=13;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" target="gateway" value="issues via">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="46" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="usesRepo" edge="1" parent="1" source="manager" style="strokeColor=#000000;fontColor=#000000;fontFamily=Arial;html=1;noEdgeStyle=1;rounded=0;fontSize=13;labelBackgroundColor=#ffffff;endArrow=open;endFill=0;exitX=0.18;exitY=1;exitPerimeter=0;entryX=0.18;entryY=0;entryPerimeter=0;" target="repo" value="accesses">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="44" y="85" as="offset" />
+            <Array as="points">
+              <mxPoint x="767.48" y="363" />
+              <mxPoint x="636" y="363" />
+              <mxPoint x="636" y="677" />
+              <mxPoint x="767.48" y="677" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pol-m" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;" value="0..*" vertex="1">
+          <mxGeometry height="21" width="36" x="621" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="pol-p" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="21" width="36" x="529" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="gw-m" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;" value="0..*" vertex="1">
+          <mxGeometry height="21" width="36" x="945" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="gw-g" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="21" width="36" x="945" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="rep-m" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;" value="0..*" vertex="1">
+          <mxGeometry height="21" width="36" x="774" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="rep-r" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=13;align=center;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="21" width="36" x="774" y="720" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,276 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="Task1b" name="T1(b) Activity - Book Service Appointments">
+    <mxGraphModel dx="1520" dy="2250" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1299" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="head" parent="1" value="T1(b)   Activity Diagram – Book Service Appointments" style="text;html=1;align=left;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#000000;fontSize=23;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="58" y="20" width="1510" height="41"/>
+        </mxCell>
+        <mxCell id="lane_owner" parent="1" value="Vehicle Owner" style="swimlane;horizontal=1;startSize=32;whiteSpace=wrap;html=1;collapsible=0;fontSize=13;fontStyle=1;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;fontColor=#000000;strokeColor=#000000;fontSize=17;startSize=42;strokeWidth=1.3;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="58" y="82" width="512" height="1147"/>
+        </mxCell>
+        <mxCell id="lane_sys" parent="1" value="AutoCare-Owner" style="swimlane;horizontal=1;startSize=32;whiteSpace=wrap;html=1;collapsible=0;fontSize=13;fontStyle=1;align=center;fillColor=#FFFFFF;swimlaneFillColor=#FFFFFF;fontColor=#000000;strokeColor=#000000;fontSize=17;startSize=42;strokeWidth=1.3;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="792" y="82" width="800" height="1147"/>
+        </mxCell>
+        <mxCell id="start" parent="lane_owner" value="" style="ellipse;html=1;shape=ellipse;fillColor=#000000;strokeColor=#000000;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="269.0" y="58.0" width="30" height="30"/>
+        </mxCell>
+        <mxCell id="m_open" parent="lane_owner" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;strokeWidth=1.4;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="263.0" y="110.0" width="42" height="32"/>
+        </mxCell>
+        <mxCell id="open" parent="lane_owner" value="Open booking or sign in" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="132.5" y="171.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="session" parent="lane_sys" value="Check session or credentials" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="56.5" y="171.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="d_session" parent="lane_sys" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;strokeWidth=1.4;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="187.0" y="264.0" width="42" height="32"/>
+        </mxCell>
+        <mxCell id="d_access" parent="lane_owner" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;strokeWidth=1.4;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="263.0" y="264.0" width="42" height="32"/>
+        </mxCell>
+        <mxCell id="quit" parent="lane_owner" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;strokeWidth=1.7;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="269.0" y="325.0" width="30" height="30"/>
+        </mxCell>
+        <mxCell id="load" parent="lane_sys" value="Load vehicles and services" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="56.5" y="362.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="m_edit" parent="lane_owner" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;strokeWidth=1.4;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="263.0" y="375.0" width="42" height="32"/>
+        </mxCell>
+        <mxCell id="flow_start_m_open" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="start" target="m_open">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_m_open_open" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="m_open" target="open">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_open_session" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="open" target="session">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_session_d_session" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="session" target="d_session">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_d_session_d_access" parent="1" value="[Sign-in needed]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_session" target="d_access">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="10" y="-13"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_d_access_quit" parent="1" value="[Quit]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_access" target="quit">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="30" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_d_access_m_open" parent="1" value="[Sign in]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_access" target="m_open">
+          <mxGeometry as="geometry" relative="1" x="-0.65">
+            <Array as="points">
+              <mxPoint x="123" y="362"/>
+              <mxPoint x="123" y="208"/>
+            </Array>
+            <mxPoint as="offset" x="0" y="-13"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_d_session_load" parent="1" value="[Authenticated]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_session" target="load">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="62" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_load_m_edit" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="load" target="m_edit">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="select" parent="lane_owner" value="Add or select a vehicle&lt;br&gt;Choose service and date" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="132.5" y="442.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="query" parent="lane_sys" value="Check date, ownership and slots" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="56.5" y="442.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="flow_m_edit_select" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="m_edit" target="select">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="ob_qry" parent="1" value="query : SlotQuery" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=9;fontSize=13;strokeWidth=1.2;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="583.0" y="523.5" width="196" height="59"/>
+        </mxCell>
+        <mxCell id="flow_select_ob_qry" parent="1" value="" style="html=1;endArrow=open;dashed=1;dashPattern=8 8;rounded=0;strokeColor=#000000;fontSize=10;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="select" target="ob_qry">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_ob_qry_query" parent="1" value="" style="html=1;endArrow=open;dashed=1;dashPattern=8 8;rounded=0;strokeColor=#000000;fontSize=10;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="ob_qry" target="query">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="d_slots" parent="lane_sys" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;strokeWidth=1.4;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="187.0" y="538.0" width="42" height="32"/>
+        </mxCell>
+        <mxCell id="d_next" parent="lane_owner" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;strokeWidth=1.4;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="263.0" y="538.0" width="42" height="32"/>
+        </mxCell>
+        <mxCell id="m_back" parent="lane_owner" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;strokeWidth=1.4;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="44.0" y="538.0" width="42" height="32"/>
+        </mxCell>
+        <mxCell id="stop_search" parent="lane_owner" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;strokeWidth=1.7;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="269.0" y="600.0" width="30" height="30"/>
+        </mxCell>
+        <mxCell id="query_error" parent="lane_sys" value="Show access or service error" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="449.5" y="525.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="end_search" parent="lane_sys" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;strokeWidth=1.7;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="586.0" y="600.0" width="30" height="30"/>
+        </mxCell>
+        <mxCell id="flow_query_d_slots" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="query" target="d_slots">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_d_slots_query_error" parent="1" value="[403 or 503]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_slots" target="query_error">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="0" y="-13"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_query_error_end_search" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="query_error" target="end_search">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_d_slots_d_next" parent="1" value="[Invalid date or no slots]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_slots" target="d_next">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="10" y="-13"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_d_next_stop_search" parent="1" value="[Cancel]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_next" target="stop_search">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="40" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_d_next_m_back" parent="1" value="[Change date]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_next" target="m_back">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="0" y="-13"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_m_back_m_edit" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=0;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="m_back" target="m_edit">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <Array as="points">
+              <mxPoint x="123" y="473"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="list_slots" parent="lane_sys" value="List slots" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="56.5" y="654.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="review" parent="lane_owner" value="Pick slot, add optional notes&lt;br&gt;and review" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="132.5" y="654.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="flow_d_slots_list_slots" parent="1" value="[Slots available]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_slots" target="list_slots">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="63" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ob_slots" parent="1" value="slots : SlotDTO [*]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=9;fontSize=13;strokeWidth=1.2;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="583.0" y="735.5" width="196" height="59"/>
+        </mxCell>
+        <mxCell id="flow_list_slots_ob_slots" parent="1" value="" style="html=1;endArrow=open;dashed=1;dashPattern=8 8;rounded=0;strokeColor=#000000;fontSize=10;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="list_slots" target="ob_slots">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_ob_slots_review" parent="1" value="" style="html=1;endArrow=open;dashed=1;dashPattern=8 8;rounded=0;strokeColor=#000000;fontSize=10;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="ob_slots" target="review">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="d_review" parent="lane_owner" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;strokeWidth=1.4;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="263.0" y="752.0" width="42" height="32"/>
+        </mxCell>
+        <mxCell id="m_revise" parent="lane_owner" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;strokeWidth=1.4;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="44.0" y="752.0" width="42" height="32"/>
+        </mxCell>
+        <mxCell id="discard" parent="lane_owner" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;strokeWidth=1.7;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="437.0" y="753.0" width="30" height="30"/>
+        </mxCell>
+        <mxCell id="flow_review_d_review" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="review" target="d_review">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_d_review_m_revise" parent="1" value="[Revise]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_review" target="m_revise">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="0" y="-13"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_m_revise_m_back" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;" edge="1" source="m_revise" target="m_back">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_d_review_discard" parent="1" value="[Cancel]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_review" target="discard">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="0" y="-13"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="confirm" parent="lane_owner" value="Submit booking" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="132.5" y="825.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="reserve" parent="lane_sys" value="Validate and reserve slot&lt;br&gt;Retry on timeout (≤3 tries total)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="46.0" y="820.5" width="324" height="67"/>
+        </mxCell>
+        <mxCell id="flow_d_review_confirm" parent="1" value="[Confirm]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_review" target="confirm">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="43" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ob_req" parent="1" value="req : BookingRequestDTO&lt;br&gt;{selection, slot, notes}" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=9;fontSize=13;strokeWidth=1.2;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="583.0" y="906.5" width="196" height="59"/>
+        </mxCell>
+        <mxCell id="flow_confirm_ob_req" parent="1" value="" style="html=1;endArrow=open;dashed=1;dashPattern=8 8;rounded=0;strokeColor=#000000;fontSize=10;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="confirm" target="ob_req">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_ob_req_reserve" parent="1" value="" style="html=1;endArrow=open;dashed=1;dashPattern=8 8;rounded=0;strokeColor=#000000;fontSize=10;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="ob_req" target="reserve">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="d_result" parent="lane_sys" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;strokeWidth=1.4;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="187.0" y="930.0" width="42" height="32"/>
+        </mxCell>
+        <mxCell id="reject" parent="lane_sys" value="Explain rejection" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="449.5" y="917.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="end_busy" parent="lane_sys" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;strokeWidth=1.7;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="586.0" y="1017.0" width="30" height="30"/>
+        </mxCell>
+        <mxCell id="flow_reserve_d_result" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="reserve" target="d_result">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_d_result_m_revise" parent="1" value="[Slot conflict or overlap (409)]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_result" target="m_revise">
+          <mxGeometry as="geometry" relative="1" x="-0.42">
+            <Array as="points">
+              <mxPoint x="123" y="1028"/>
+            </Array>
+            <mxPoint as="offset" x="0" y="-13"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_d_result_reject" parent="1" value="[400, 403 or 503]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_result" target="reject">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="0" y="-13"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow_reject_end_busy" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="reject" target="end_busy">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="persist" parent="lane_sys" value="Save and log booking&lt;br&gt;Cache confirmation&lt;br&gt;Queue alert if enabled" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="52.0" y="994.0" width="312" height="76"/>
+        </mxCell>
+        <mxCell id="view" parent="lane_owner" value="View confirmation" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#FFFFFF;strokeColor=#000000;fontSize=11;fontSize=15;strokeWidth=1.3;arcSize=38;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="132.5" y="1003.0" width="303" height="58"/>
+        </mxCell>
+        <mxCell id="done" parent="lane_owner" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;strokeWidth=1.7;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="269.0" y="1095.0" width="30" height="30"/>
+        </mxCell>
+        <mxCell id="flow_d_result_persist" parent="1" value="[Reserved]" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="d_result" target="persist">
+          <mxGeometry as="geometry" relative="1" x="0">
+            <mxPoint as="offset" x="49" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ob_conf" parent="1" value="booking : BookingDTO" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=9;fontSize=13;strokeWidth=1.2;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="583.0" y="1084.5" width="196" height="59"/>
+        </mxCell>
+        <mxCell id="flow_persist_ob_conf" parent="1" value="" style="html=1;endArrow=open;dashed=1;dashPattern=8 8;rounded=0;strokeColor=#000000;fontSize=10;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="persist" target="ob_conf">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_ob_conf_view" parent="1" value="" style="html=1;endArrow=open;dashed=1;dashPattern=8 8;rounded=0;strokeColor=#000000;fontSize=10;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" source="ob_conf" target="view">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="flow_view_done" parent="1" value="" style="html=1;endArrow=open;rounded=0;strokeColor=#000000;fontSize=11;fontStyle=1;labelBackgroundColor=#FFFFFF;edgeStyle=none;strokeWidth=1.35;endSize=10;fontSize=13;dashPattern=6 5;fontFamily=Arial;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" source="view" target="done">
+          <mxGeometry as="geometry" relative="1" x="0"/>
+        </mxCell>
+        <mxCell id="legend" parent="1" value="Solid arrows show control flow. Dashed arrows show object flow." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#000000;fontSize=14;fontFamily=Arial;" vertex="1">
+          <mxGeometry as="geometry" x="58" y="1244" width="1530" height="32"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

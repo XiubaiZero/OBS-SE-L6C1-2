@@ -1,0 +1,364 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="Task3b" name="T3(b) Sequence - AppointmentBookingService">
+    <mxGraphModel dx="2480" dy="1820" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="2076" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="head" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=17;fontStyle=1;fontColor=#000000;fontSize=22;fontFamily=Arial;fontFamily=Arial;fontFamily=Arial;" value="T3(b)   Sequence Diagram – AppointmentBookingService" vertex="1">
+          <mxGeometry as="geometry" x="57" y="18" width="1540" height="36"/>
+        </mxCell>
+        <mxCell id="sub" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="Precondition: authenticated owner." vertex="1">
+          <mxGeometry as="geometry" x="58" y="56" width="1520" height="17"/>
+        </mxCell>
+        <mxCell id="sd_frame" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="34" y="92" width="1586" height="1949"/>
+        </mxCell>
+        <mxCell id="sd" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=14;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="sd  AppointmentBookingService" vertex="1">
+          <mxGeometry as="geometry" x="48" y="99" width="980" height="23"/>
+        </mxCell>
+        <mxCell id="ll_ui" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;spacingBottom=-14;overflow=visible;labelBackgroundColor=#FFFFFF;fontSize=10;size=45;strokeColor=#000000;fillColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value="Owner" vertex="1">
+          <mxGeometry as="geometry" x="97.0" y="132" width="24" height="1892"/>
+        </mxCell>
+        <mxCell id="ll_mgr" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=45;strokeColor=#000000;fillColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value=":BookingManager" vertex="1">
+          <mxGeometry as="geometry" x="416.0" y="132" width="232" height="1892"/>
+        </mxCell>
+        <mxCell id="ll_client" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=45;strokeColor=#000000;fillColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value=":BookingClient" vertex="1">
+          <mxGeometry as="geometry" x="872.0" y="132" width="232" height="1892"/>
+        </mxCell>
+        <mxCell id="ll_repo" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=45;strokeColor=#000000;fillColor=#FFFFFF;fontSize=15;fontFamily=Arial;" value=":BookingRepository" vertex="1">
+          <mxGeometry as="geometry" x="1334.0" y="132" width="232" height="1892"/>
+        </mxCell>
+        <mxCell id="dispatch" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=0;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="54" y="203" width="1545" height="1798"/>
+        </mxCell>
+        <mxCell id="dispatch_op" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="alt" vertex="1">
+          <mxGeometry as="geometry" x="63" y="211" width="40" height="17"/>
+        </mxCell>
+        <mxCell id="dispatch_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[find available slots]" vertex="1">
+          <mxGeometry as="geometry" x="151" y="211" width="265" height="17"/>
+        </mxCell>
+        <mxCell id="act_query_ui" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="104" y="265" width="10" height="274"/>
+        </mxCell>
+        <mxCell id="act_query_mgr" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="527" y="265" width="10" height="274"/>
+        </mxCell>
+        <mxCell id="query" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="getAvailableSlots(owner, veh, type, date)" edge="1" source="act_query_ui" target="act_query_mgr">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="act_verify_client" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="983" y="298" width="10" height="33"/>
+        </mxCell>
+        <mxCell id="verify" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.120437956;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="verifyVehicleOwnership(owner, veh)" edge="1" source="act_query_mgr" target="act_verify_client">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="verify_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;dashed=1;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.240875912;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="owned : Boolean" edge="1" source="act_verify_client" target="act_query_mgr">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="access" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=0;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="431" y="349" width="1158" height="155"/>
+        </mxCell>
+        <mxCell id="access_op" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="alt" vertex="1">
+          <mxGeometry as="geometry" x="440" y="357" width="40" height="17"/>
+        </mxCell>
+        <mxCell id="access_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[invalid date or vehicle not owned]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="357" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="access_result" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="result: null" vertex="1">
+          <mxGeometry as="geometry" x="1039" y="357" width="363" height="17"/>
+        </mxCell>
+        <mxCell id="ok_rule" parent="1" style="line;strokeWidth=1;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="431" y="391" width="1158" height="1"/>
+        </mxCell>
+        <mxCell id="ok_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[valid date and vehicle owned]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="399" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="ok_result" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="result: slots : SlotDTO[*]" vertex="1">
+          <mxGeometry as="geometry" x="1039" y="399" width="363" height="17"/>
+        </mxCell>
+        <mxCell id="act_slots_client" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="983" y="453" width="10" height="33"/>
+        </mxCell>
+        <mxCell id="slots" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.686131387;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="queryAvailableSlots(date, type)" edge="1" source="act_query_mgr" target="act_slots_client">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="slots_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;dashed=1;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.806569343;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="slots : SlotDTO[*]" edge="1" source="act_slots_client" target="act_query_mgr">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="query_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=1.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="result : SlotDTO[*]" edge="1" source="act_query_mgr" target="act_query_ui">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="op_book_rule" parent="1" style="line;strokeWidth=1;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="54" y="557" width="1545" height="1"/>
+        </mxCell>
+        <mxCell id="op_book_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[create booking]" vertex="1">
+          <mxGeometry as="geometry" x="151" y="565" width="265" height="17"/>
+        </mxCell>
+        <mxCell id="act_book_ui" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="104" y="619" width="10" height="373"/>
+        </mxCell>
+        <mxCell id="act_book_mgr" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="527" y="619" width="10" height="373"/>
+        </mxCell>
+        <mxCell id="book" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="createAppointment(req)" edge="1" source="act_book_ui" target="act_book_mgr">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="attempt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=0;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="431" y="632" width="1158" height="113"/>
+        </mxCell>
+        <mxCell id="attempt_op" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="loop" vertex="1">
+          <mxGeometry as="geometry" x="440" y="640" width="40" height="17"/>
+        </mxCell>
+        <mxCell id="attempt_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[reservation pending]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="640" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="act_reserve_client" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="983" y="694" width="10" height="33"/>
+        </mxCell>
+        <mxCell id="reserve" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.201072386;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="reserve(req)" edge="1" source="act_book_mgr" target="act_reserve_client">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reserve_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;dashed=1;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.289544236;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="reservation : ReservationResult" edge="1" source="act_reserve_client" target="act_book_mgr">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="booked" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=0;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="431" y="760" width="1158" height="197"/>
+        </mxCell>
+        <mxCell id="booked_op" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="alt" vertex="1">
+          <mxGeometry as="geometry" x="440" y="768" width="40" height="17"/>
+        </mxCell>
+        <mxCell id="booked_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[request rejected]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="768" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="booked_result" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="result: null" vertex="1">
+          <mxGeometry as="geometry" x="1039" y="768" width="363" height="17"/>
+        </mxCell>
+        <mxCell id="busy_rule" parent="1" style="line;strokeWidth=1;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="431" y="802" width="1158" height="1"/>
+        </mxCell>
+        <mxCell id="busy_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[reservation failed]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="810" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="busy_result" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="result: null" vertex="1">
+          <mxGeometry as="geometry" x="1039" y="810" width="363" height="17"/>
+        </mxCell>
+        <mxCell id="saved_rule" parent="1" style="line;strokeWidth=1;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="431" y="844" width="1158" height="1"/>
+        </mxCell>
+        <mxCell id="saved_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[slot reserved]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="852" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="saved_result" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="result: booking : BookingDTO" vertex="1">
+          <mxGeometry as="geometry" x="1039" y="852" width="363" height="17"/>
+        </mxCell>
+        <mxCell id="act_insert_repo" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="1445" y="906" width="10" height="33"/>
+        </mxCell>
+        <mxCell id="insert" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.769436997;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="insert(req, ref)" edge="1" source="act_book_mgr" target="act_insert_repo">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-231" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="insert_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;dashed=1;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.857908847;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="booking : BookingDTO" edge="1" source="act_insert_repo" target="act_book_mgr">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-231" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="book_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=1.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="result : BookingDTO" edge="1" source="act_book_mgr" target="act_book_ui">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="op_change_rule" parent="1" style="line;strokeWidth=1;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="54" y="1010" width="1545" height="1"/>
+        </mxCell>
+        <mxCell id="op_change_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[reschedule booking]" vertex="1">
+          <mxGeometry as="geometry" x="151" y="1018" width="265" height="17"/>
+        </mxCell>
+        <mxCell id="act_change_ui" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="104" y="1072" width="10" height="444"/>
+        </mxCell>
+        <mxCell id="act_change_mgr" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="527" y="1072" width="10" height="444"/>
+        </mxCell>
+        <mxCell id="change" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="rescheduleAppointment(id, owner, date, slot)" edge="1" source="act_change_ui" target="act_change_mgr">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="act_load_repo" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="1445" y="1105" width="10" height="33"/>
+        </mxCell>
+        <mxCell id="load" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.074324324;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="findEditable(id, owner)" edge="1" source="act_change_mgr" target="act_load_repo">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-231" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="load_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;dashed=1;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.148648649;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="appt : Appointment [0..1]" edge="1" source="act_load_repo" target="act_change_mgr">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-231" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="allowed" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=0;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="431" y="1156" width="1158" height="325"/>
+        </mxCell>
+        <mxCell id="allowed_op" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="alt" vertex="1">
+          <mxGeometry as="geometry" x="440" y="1164" width="40" height="17"/>
+        </mxCell>
+        <mxCell id="allowed_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[booking cannot be changed]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="1164" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="allowed_result" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="result: null" vertex="1">
+          <mxGeometry as="geometry" x="1039" y="1164" width="363" height="17"/>
+        </mxCell>
+        <mxCell id="move_rule" parent="1" style="line;strokeWidth=1;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="431" y="1198" width="1158" height="1"/>
+        </mxCell>
+        <mxCell id="move_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[booking can be changed]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="1206" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="act_replace_client" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="983" y="1260" width="10" height="33"/>
+        </mxCell>
+        <mxCell id="replace" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.423423423;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="reserveReplacement(appt, date, slot)" edge="1" source="act_change_mgr" target="act_replace_client">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="replace_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;dashed=1;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.497747748;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="reservation : ReservationResult" edge="1" source="act_replace_client" target="act_change_mgr">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="0" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reserved" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=0;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="444" y="1311" width="1135" height="155"/>
+        </mxCell>
+        <mxCell id="reserved_op" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="alt" vertex="1">
+          <mxGeometry as="geometry" x="453" y="1319" width="40" height="17"/>
+        </mxCell>
+        <mxCell id="reserved_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[new slot unavailable]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="1319" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="reserved_result" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="result: null (booking unchanged)" vertex="1">
+          <mxGeometry as="geometry" x="1039" y="1319" width="363" height="17"/>
+        </mxCell>
+        <mxCell id="moved_rule" parent="1" style="line;strokeWidth=1;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="444" y="1353" width="1135" height="1"/>
+        </mxCell>
+        <mxCell id="moved_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[new slot reserved]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="1361" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="moved_result" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="result: booking : BookingDTO" vertex="1">
+          <mxGeometry as="geometry" x="1039" y="1361" width="363" height="17"/>
+        </mxCell>
+        <mxCell id="act_persist_repo" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="1445" y="1415" width="10" height="33"/>
+        </mxCell>
+        <mxCell id="persist" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.772522523;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="move(id, date, slot, ref)" edge="1" source="act_change_mgr" target="act_persist_repo">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-231" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="persist_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;dashed=1;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.846846847;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="booking : BookingDTO" edge="1" source="act_persist_repo" target="act_change_mgr">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-231" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="change_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=1.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="result : BookingDTO" edge="1" source="act_change_mgr" target="act_change_ui">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="op_cancel_rule" parent="1" style="line;strokeWidth=1;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="54" y="1534" width="1545" height="1"/>
+        </mxCell>
+        <mxCell id="op_cancel_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[cancel booking]" vertex="1">
+          <mxGeometry as="geometry" x="151" y="1542" width="265" height="17"/>
+        </mxCell>
+        <mxCell id="act_cancel_ui" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="104" y="1596" width="10" height="203"/>
+        </mxCell>
+        <mxCell id="act_cancel_mgr" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="527" y="1596" width="10" height="203"/>
+        </mxCell>
+        <mxCell id="cancel" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="cancelAppointment(id, owner, reason)" edge="1" source="act_cancel_ui" target="act_cancel_mgr">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="act_cancelled_repo" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="1445" y="1629" width="10" height="33"/>
+        </mxCell>
+        <mxCell id="cancelled" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.162561576;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="cancel(id, owner, reason)" edge="1" source="act_cancel_mgr" target="act_cancelled_repo">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-231" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cancelled_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;dashed=1;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.325123153;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="cancelled : Boolean" edge="1" source="act_cancelled_repo" target="act_cancel_mgr">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-231" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cancelresult" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;dashed=0;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="431" y="1680" width="1158" height="84"/>
+        </mxCell>
+        <mxCell id="cancelresult_op" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13;fontColor=#000000;fillColor=#FFFFFF;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="alt" vertex="1">
+          <mxGeometry as="geometry" x="440" y="1688" width="40" height="17"/>
+        </mxCell>
+        <mxCell id="cancelresult_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[booking cancelled]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="1688" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="cancelresult_result" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="result: true" vertex="1">
+          <mxGeometry as="geometry" x="1039" y="1688" width="363" height="17"/>
+        </mxCell>
+        <mxCell id="kept_rule" parent="1" style="line;strokeWidth=1;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="431" y="1722" width="1158" height="1"/>
+        </mxCell>
+        <mxCell id="kept_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[booking not cancelled]" vertex="1">
+          <mxGeometry as="geometry" x="572" y="1730" width="340" height="17"/>
+        </mxCell>
+        <mxCell id="kept_result" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontStyle=0;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="result: false" vertex="1">
+          <mxGeometry as="geometry" x="1039" y="1730" width="363" height="17"/>
+        </mxCell>
+        <mxCell id="cancel_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=1.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="result : Boolean" edge="1" source="act_cancel_mgr" target="act_cancel_ui">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="op_list_rule" parent="1" style="line;strokeWidth=1;strokeColor=#000000;dashed=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="54" y="1817" width="1545" height="1"/>
+        </mxCell>
+        <mxCell id="op_list_guard" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;fontSize=13.5;fontColor=#000000;fillColor=none;strokeColor=none;whiteSpace=nowrap;fontFamily=Arial;" value="[view bookings]" vertex="1">
+          <mxGeometry as="geometry" x="151" y="1825" width="265" height="17"/>
+        </mxCell>
+        <mxCell id="act_list_ui" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="104" y="1879" width="10" height="104"/>
+        </mxCell>
+        <mxCell id="act_list_mgr" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="527" y="1879" width="10" height="104"/>
+        </mxCell>
+        <mxCell id="list" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="getOwnerAppointments(owner)" edge="1" source="act_list_ui" target="act_list_mgr">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+        <mxCell id="act_history_repo" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;" value="" vertex="1">
+          <mxGeometry as="geometry" x="1445" y="1912" width="10" height="33"/>
+        </mxCell>
+        <mxCell id="history" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=1;exitY=0.317307692;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="findByOwner(owner)" edge="1" source="act_list_mgr" target="act_history_repo">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-231" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="history_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;fontSize=10;labelBackgroundColor=#FFFFFF;strokeColor=#000000;dashed=1;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.634615385;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="bookings : BookingDTO[*]" edge="1" source="act_history_repo" target="act_list_mgr">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="offset" x="-231" y="0"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="list_ret" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#000000;fontSize=14;labelBackgroundColor=#FFFFFF;strokeWidth=1;spacingBottom=1;fontFamily=Arial;exitX=0;exitY=1.000000000;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=1.000000000;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=none;rounded=0;" value="result : BookingDTO[*]" edge="1" source="act_list_mgr" target="act_list_ui">
+          <mxGeometry as="geometry" relative="1"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
